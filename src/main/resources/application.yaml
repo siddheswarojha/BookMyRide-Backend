@@ -1,0 +1,17 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: BookMyRide
+  profiles:
+    active: dev
+
+jwt:
+  secret: "h3TQTXxL6MN9db1GmWgP8+jo9eG4n0QWsHADuX5vQEU="
+  expiration: 3600000
+
+
+logging:
+  level:
+    root: INFO
